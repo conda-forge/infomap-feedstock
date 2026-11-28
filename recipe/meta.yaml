@@ -1,5 +1,5 @@
 {% set name = "infomap" %}
-{% set version = "2.16.0" %}
+{% set version = "2.16.1" %}
 
 package:
   name: infomap
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/infomap-{{ version }}.tar.gz
-  sha256: 1e1f13458cbc6fa4d89c559acf5e0bcfd11c5012100dff022f5861a871b56d70
+  sha256: 887ae4a0354c3ef4e145d9d95eb241476601654d901994f15bbdbe7f64c57c17
 
 build:
   number: 0
